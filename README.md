@@ -37,4 +37,7 @@ Este repositório contém o código para uma galeria de imagens simples, mostran
 - As imagens utilizadas no projeto são retiradas do Pexels.
 
 
+## 👤 Autor
+
+   Projeto desenvolvido por Pedro Henrique.
 
